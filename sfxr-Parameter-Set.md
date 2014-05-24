@@ -24,7 +24,7 @@ This page both tries to explain the main parameters of sfxr and how to change th
 | | | | | |
 | Repeat Speed | When != 0, the sound gets repeated. The envelope and all sweeps except the frequency one still apply. | 0 - 1 | faster repeats | `Sound.repeatSpeed` |
 | | | | | |
-| Phaser Offset | How much the phaser effect is offset from the current sound. | -1 - 0 | stronger phaser | `Sound.phaser.offset` |
+| Phaser Offset | How much the phaser effect is offset from the current sound. | -1 - 1 | stronger phaser | `Sound.phaser.offset` |
 | Phaser Sweep | Slides the phaser offset while the sound is playing. | -1 - 1 | more upwards | `Sound.phaser.sweep` |
 | | | | | |
 | LP Filter Cutoff | Blocks the frequencies from the output that are lower than this value. | 0 - 1 | less is cut off | `Sound.lowpass.cutoff` |
