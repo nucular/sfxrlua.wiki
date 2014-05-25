@@ -1,7 +1,7 @@
 This page both tries to explain the main parameters of sfxr and how to change these parameters of a sfxr.lua `Sound` object. The understanding of the basics of sound generation is assumed.
 
-| Parameter | Description | Main range | The higher the... | Object member |
-|-----------|-------------|------------|-----------|---------------|
+| Parameter | Description | Main range | The higher the... | `Sound` instance member |
+|-----------|-------------|------------|-------------------|-------------------------|
 | Attack Time | How fast the sound "swells up", i.e gets to the peak volume. | 0 - 1 | slower | `Sound.envelope.attack` |
 | Sustain Time | How long the sound stays on the peak volume. | 0-1 | longer | `Sound.envelope.sustain` |
 | Sustain Punch | Increases the peak volume at the start of the sustain. Creates a hit-like effect. | 0 - 1 | stronger | `Sound.envelope.punch` |
