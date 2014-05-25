@@ -24,7 +24,7 @@ The sfxr.lua library exposes the `sfxr.Sound` class, its constructor, which can 
 ### Class functions ###
 | Class function | Description |
 |----------------|-------------|
-| `Sound:resetParameters()` | Reset all parameters to the value of the sfxr starting sound. |
+| `Sound:resetParameters()` | Reset all parameters to the value of the sfxr default sound. |
 | `Sound:resetBuffers()` | Clear `Sound.phaserBuffer` and `Sound.noiseBuffer` with zeroes. |
 | `Sound:generate(freq, bits)` | Create an iterator which yields the sample data of the sound, intended to be played with a sample rate of `freq` and `bits` bits per sample. |
 | `Sound:getEnvelopeLimit(freq)` | Calculate the maximal amount of samples yielded by `Sound.generate(freq, bits)` that the current ASDR parameters allow when using a sample rate of `freq`. |
