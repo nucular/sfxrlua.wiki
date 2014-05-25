@@ -1,0 +1,37 @@
+This page is going to be a collection of sfxr.lua-related sample scripts and snippets. Feel free to use any of them in your stuff.
+
+#### Playing a random sound ####
+With [Löve2D](http://love2d.org) 0.9
+```lua
+local sfxr = require("sfxr")
+
+function love.load()
+    local sound = sfxr.newSound()
+    sound:randomize()
+    love.audio.newSource(sound:generateSoundData()):play()
+end
+```
+With [lao](https://github.com/TheLinx/lao)
+```lua
+require("ao")
+local sfxr = require("sfxr")
+
+local driverId = ao.defaultDriverId()
+local device = ao.openLive(driverId, {bits = 16, rate = 44100, channels = 1})
+
+local sound = sfxr.newSound()
+sound:randomize()
+
+local buffer = sound:generateString()
+device:play(buffer, #buffer)
+```
+
+#### Iterating over the live-generated sample data ####
+```lua
+local sound = sfxr.newSound()
+-- v will be a floating point number between -1 and 1 in this case
+for v in sound:generate() do
+    -- do your stuff with v here
+end
+```
+
