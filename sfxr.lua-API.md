@@ -29,8 +29,9 @@ The sfxr.lua library exposes the `sfxr.Sound` class, its constructor, which can 
 | `Sound:generate(freq, bits)` | Create an iterator which yields the sample data of the sound, intended to be played with a sample rate of `freq` and `bits` bits per sample. |
 | `Sound:getEnvelopeLimit(freq)` | Calculate the maximal amount of samples yielded by `Sound.generate(freq, bits)` that the current ASDR parameters allow when using a sample rate of `freq`. |
 | `Sound:getLimit(freq)` | Currently only a wrapper for `Sound.getEnvelopeLimit(freq)`. |
-| `Sound:generateTable(freq, bits)` | Places the samples that `Sound:generate(freq, bits)` yields in a table and returns it. |
-| `Sound:generateSoundData(freq, bits)` | Creates a `love.sound.SoundData`, places the samples that `Sound:generate(freq, bits)` yields in it and returns it. |
+| `Sound:generateTable(freq, bits)` | Places the samples that `Sound:generate(freq, bits)` yields into a table and returns it. May be an empty table. |
+| `Sound:generateSoundData(freq, bits)` | Creates a `love.sound.SoundData`, places the samples that `Sound:generate(freq, bits)` yields into it and either returns it or nothing if no samples where created. |
+| `Sound:play(freq, bits)` | Creates a `love.audio.Source` and plays it. Returns either the Source or nothing if no samples where created. |
 
 ### Generators/Randomizers ###
 | Class function | Description |
