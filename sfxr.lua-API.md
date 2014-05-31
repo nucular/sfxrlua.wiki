@@ -1,6 +1,6 @@
 The sfxr.lua library exposes the `sfxr.Sound` class, its constructor, which can be called to create instances of the class, and some contants. Everything else will presumably be placed into the class table.
 
-**For the parameter API of the `Sound` class [look here](sfxr-Parameter-Set).**
+**For the parameters of the `Sound` class [look here](sfxr-Parameter-Set).**
 
 | Library member | Description |
 |----------------|-------------|
