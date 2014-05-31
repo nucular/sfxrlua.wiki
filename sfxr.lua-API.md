@@ -32,6 +32,7 @@ The sfxr.lua library exposes the `sfxr.Sound` class, its constructor, which can 
 | `Sound:generateTable(freq, bits)` | Places the samples that `Sound:generate(freq, bits)` yields into a table and returns it. May be an empty table. |
 | `Sound:generateSoundData(freq, bits)` | Creates a `love.sound.SoundData`, places the samples that `Sound:generate(freq, bits)` yields into it and either returns it or nothing if no samples where created. |
 | `Sound:play(freq, bits)` | Creates a `love.audio.Source` and plays it. Returns either the Source or nothing if no samples where created. |
+| `Sound:exportWAV(f, freq, bits)` | Generates the samples data and exports it in the RIFF WAV format to `f`, which must be either a path for `io.open`, a Lua file handle or a `love.filesystem.File` object. `sfxr.BITS_FLOAT` is not accepted as the `bits` argument. |
 
 ### Generators/Randomizers ###
 | Class function | Description |
