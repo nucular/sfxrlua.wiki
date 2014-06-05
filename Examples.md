@@ -35,3 +35,22 @@ for v in sound:generate() do
 end
 ```
 
+#### Saving and loading with the [Löve2D](http://love2d.org) file API
+```lua
+local sound = sfxr.newSound()
+sound:randomize()
+local f = love.filesystem.newFile("sound.lua")
+f:open("w")
+sound:save(f)
+f:flush()
+f:close()
+```
+
+```lua
+local sound = sfxr.newSound()
+local f = love.filesystem.newFile("sound.lua")
+f:open("r")
+sound:load(f)
+f:close()
+sound:play()
+```
