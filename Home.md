@@ -1,5 +1,5 @@
 Welcome to the sfxr.lua wiki!
-This aims to provide both a brief introduction to the sfxr parameter list and how to use the sfxr.lua library to create sounds on the go.
+This aims to provide both a brief introduction to the sfxr parameter list and how to use the sfxr.lua library to create sounds dynamically.
 
 - [The main sfxr.lua API](sfxr.lua-API)
 - [sfxr and `Sound` object parameters](sfxr-Parameter-Set)
