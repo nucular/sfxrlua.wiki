@@ -1,4 +1,4 @@
-This page is going to be a collection of sfxr.lua-related sample scripts and snippets. Feel free to use any of them in your stuff.
+This page is going to be a collection of sfxr.lua-related sample scripts and snippets. They are generally licensed in the Public Domain. Also feel free to add your own snippets.
 
 #### Playing a random sound ####
 With [Löve2D](http://love2d.org) 0.9
