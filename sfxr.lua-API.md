@@ -5,7 +5,7 @@ The sfxr.lua library exposes the `sfxr.Sound` class, its constructor, which can 
 | Library member | Description |
 |----------------|-------------|
 | `sfxr.Sound` | The Sound class table. |
-| `sfxr.newSound(f)` | Creates a new table, sets `sfxr.Sound` as its metatable and returns it. When `f` is passed, `self:load(f)` is called for loading from a Lua script. |
+| `sfxr.newSound()` | Creates a new table, sets `sfxr.Sound` as its metatable and returns it. |
 
 ### Constants ###
 | Library member | Value | Description |
