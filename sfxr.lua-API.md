@@ -10,7 +10,7 @@ The sfxr.lua library exposes the `sfxr.Sound` class, its constructor, which can 
 ### Constants ###
 | Library member | Value | Description |
 |----------------|-------|-------------|
-| `sfxr.VERSION` | "0.0" | The API version of the sfxr.lua library. Is used for saving and loading. |
+| `sfxr.VERSION` | "0.1" | The API version of the sfxr.lua library. Is used for saving and loading. |
 | `sfxr.SQUARE` | 0 | Set `Sound.waveType` to it to use a pulsed sound generator. |
 | `sfxr.SAWTOOTH` | 1 | Use a sawtooth-formed sound generator. |
 | `sfxr.SINE` | 2 | Use a sine-formed sound generator. |
@@ -26,7 +26,6 @@ The sfxr.lua library exposes the `sfxr.Sound` class, its constructor, which can 
 | Class function | Description |
 |----------------|-------------|
 | `Sound:resetParameters()` | Reset all parameters to the value of the sfxr default sound. |
-| `Sound:resetBuffers()` | Clear `Sound.phaserBuffer` and `Sound.noiseBuffer` with zeroes. |
 | `Sound:generate(freq, bits)` | Create an iterator which yields the sample data of the sound, intended to be played with a sample rate of `freq` and `bits` bits per sample. |
 | `Sound:getEnvelopeLimit(freq)` | Calculate the maximal amount of samples yielded by `Sound.generate(freq, bits)` that the current ASDR parameters allow when using a sample rate of `freq`. |
 | `Sound:getLimit(freq)` | Currently only a wrapper for `Sound.getEnvelopeLimit(freq)`. |
