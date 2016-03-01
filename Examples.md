@@ -1,3 +1,5 @@
+**NOTE: [The project documentation has been moved here](http://nucular.github.io/sfxrlua/).**
+
 This page is going to be a collection of sfxr.lua-related sample scripts and snippets. They are generally licensed in the Public Domain. Also feel free to add your own snippets.
 
 #### Playing a random sound ####
