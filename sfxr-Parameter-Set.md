@@ -1,3 +1,5 @@
+**NOTE: [The project documentation has been moved here](http://nucular.github.io/sfxrlua/).**
+
 This page both tries to explain the main parameters of a sfxr sound and how to use them on a sfxr.lua `Sound` instance. Basic knowledge of sound generation is highly recommended.
 
 | Parameter | Description | Main range | The higher the... | `Sound` instance property |
