@@ -1,3 +1,5 @@
+**NOTE: [The project documentation has been moved here](http://nucular.github.io/sfxrlua/).**
+
 The sfxr.lua library exposes the `sfxr.Sound` class, its constructor, which can be called to create instances of the class, and some contants. Everything else will presumably be placed into the class table.
 
 **For the parameters of the `Sound` class [look here](sfxr-Parameter-Set).**
